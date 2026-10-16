@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Dataset : ne pas envoyer les images par défaut
+Dataset/
+
+# Modèles entraînés : à envoyer uniquement si nécessaire
+*.pt
+
+# Éviter un dépôt imbriqué par erreur
+projet_reconnaissance_faciale-/
+
